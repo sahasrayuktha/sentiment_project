@@ -1,0 +1,4 @@
+text,sentiment,compound
+I love Python,Positive,0.637
+This movie is bad,Negative,-0.542
+Today is a great day,Positive,0.625
